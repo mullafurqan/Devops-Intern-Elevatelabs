@@ -1,9 +1,11 @@
-# DevOps Intern – Elevate Labs 🚀
+# 🚀 DEVOPS INTERN – ELEVATE LABS
 
-This repository contains all DevOps tasks completed as part of the Elevate Labs DevOps Internship Program.
-All individual task repositories have been consolidated into a single repository while preserving the original commit history for each task using git subtree.
+This repository contains all DevOps tasks completed as part of the **Elevate Labs DevOps Internship Program**.
+All individual task repositories have been consolidated into a single repository while **preserving the original commit history** using `git subtree`.
 
-Repository Structure
+---
+
+## 📂 REPOSITORY STRUCTURE
 
 Devops-Intern-Elevatelabs/
 ├── Task-1/
@@ -18,49 +20,53 @@ Devops-Intern-Elevatelabs/
 
 Each task folder contains its complete implementation along with the original commit history.
 
-Tasks Description
+---
 
-Task 1 – Linux Fundamentals
+## 🧪 TASKS DESCRIPTION
+
+### 🔹 TASK 1 – LINUX FUNDAMENTALS
 - Linux command-line basics
 - File system navigation
 - Permissions and process management
 
-Task 2 – Git & GitHub
+### 🔹 TASK 2 – GIT & GITHUB
 - Git version control fundamentals
 - Branching and merging
 - GitHub repository management
 
-Task 3 – Cloud Computing (AWS Basics)
+### 🔹 TASK 3 – CLOUD COMPUTING (AWS BASICS)
 - Introduction to cloud computing
 - AWS core services (EC2, S3, IAM)
 - Basic cloud architecture concepts
 
-Task 4 – Docker & Containerization
+### 🔹 TASK 4 – DOCKER & CONTAINERIZATION
 - Docker images and containers
 - Writing Dockerfiles
 - Container lifecycle management
 
-Task 5 – Kubernetes Basics
+### 🔹 TASK 5 – KUBERNETES BASICS
 - Kubernetes architecture
 - Pods, services, and deployments
 - Basic cluster operations
 
-Task 6 – CI/CD Concepts
+### 🔹 TASK 6 – CI/CD CONCEPTS
 - Continuous Integration and Deployment
 - CI/CD pipeline fundamentals
 - Automation concepts
 
-Task 7 – Infrastructure as Code (Terraform)
+### 🔹 TASK 7 – INFRASTRUCTURE AS CODE (TERRAFORM)
 - Terraform basics
 - Providers and resources
 - Automating infrastructure provisioning
 
-Task 8 – Monitoring & Logging
+### 🔹 TASK 8 – MONITORING & LOGGING
 - Monitoring fundamentals
 - Logging concepts
 - Observability basics
 
-Tools & Technologies Used
+---
+
+## 🛠️ TOOLS & TECHNOLOGIES USED
 - Linux
 - Git & GitHub
 - AWS
@@ -70,16 +76,22 @@ Tools & Technologies Used
 - CI/CD Tools
 - Monitoring & Logging Tools
 
-Key Highlights
+---
+
+## ⭐ KEY HIGHLIGHTS
 - Single consolidated DevOps repository
 - Original commit history preserved
 - Clean and professional folder structure
 - Suitable for internships, interviews, and portfolio showcase
 
-Author
-Furqan Mulla
-Computer Science Engineering Student
+---
+
+## 👨‍💻 AUTHOR
+Furqan Mulla  
+Computer Science Engineering Student  
 GitHub: https://github.com/mullafurqan
 
-Disclaimer
+---
+
+## 📌 DISCLAIMER
 This repository is created for learning, practice, and internship evaluation purposes as part of the Elevate Labs DevOps Internship program.
