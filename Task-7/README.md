@@ -82,9 +82,6 @@ docker rm netdata
 ✅ Monitored **CPU, Memory, Disk, Network, and Docker Containers**  
 ✅ Understood lightweight, real-time monitoring for servers and applications  
 
-## 🖼️ Screenshot
-_Add your dashboard screenshot below:_
-![Netdata Dashboard](./screenshot.png)
 
 ## 👨‍💻 Author
 **Furqan Mulla**  
